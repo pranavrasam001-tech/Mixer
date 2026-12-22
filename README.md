@@ -1,7 +1,7 @@
 # Manual Hand-Crank Juice Mixer
 
 A 3D CAD project designed using **Autodesk Fusion 360**. The idea behind this project is to create a juice mixer that works without electricity. You turn a hand crank on the lid, and a gear system spins the blades inside the container to mix the juice.
-
+**Printable model:** https://www.printables.com/model/1970948-mixer
 ## About the Project
 
 This juice mixer is made up of a container, a base, a lid with a crank, a gear drive and a blade assembly. Turning the crank drives a small 40-tooth gear, which turns a larger 60-tooth gear on a long drive shaft. The drive shaft carries a blade hub with four angled blades near the bottom of the container.
